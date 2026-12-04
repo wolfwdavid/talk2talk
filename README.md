@@ -2,7 +2,7 @@
 
 Live: https://app-9261f.fef3b.app.bluehost.ai/
 
-Project page: https://peihannnn.github.io/talk2talk/
+Project page: https://peihannnn.github.io/talk2talk-vibeathon/
 
 Large raw data (Steam review dumps, tagged batches, import files) is not in the repo; rebuild it with `tools/collect.py` and `tools/build_seed.py`. `tasks/todo.md` is a local-only handoff file.
 
