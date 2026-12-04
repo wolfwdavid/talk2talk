@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>talk2talk</title>
+<meta name="description" content="Finds Steam games whose players ask for a language the game doesn't support.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;800&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#0b0f14; --card:#121922; --line:#1f2a36; --text:#e6edf3; --muted:#8b9bab; --accent:#2dd4bf; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 "Plus Jakarta Sans",system-ui,sans-serif; }
+  main { max-width:880px; margin:0 auto; padding:56px 16px 80px; }
+  .label { font:500 12px "JetBrains Mono",monospace; letter-spacing:.12em; text-transform:uppercase; color:var(--accent); }
+  h1 { font-size:clamp(40px,8vw,72px); font-weight:800; margin:8px 0 12px; letter-spacing:-.02em; }
+  h2 { font-size:22px; margin:48px 0 12px; }
+  p.lead { font-size:clamp(18px,2.6vw,22px); color:var(--muted); margin:0 0 28px; max-width:640px; }
+  .btns { display:flex; flex-wrap:wrap; gap:12px; }
+  a.btn { display:inline-block; padding:12px 20px; border-radius:10px; text-decoration:none; font-weight:600; border:1px solid var(--line); color:var(--text); }
+  a.btn.primary { background:var(--accent); color:#04201c; border-color:var(--accent); }
+  a.btn:focus-visible, a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
+  video { width:100%; border-radius:14px; border:1px solid var(--line); margin-top:40px; background:#000; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:12px; margin-top:40px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px; }
+  .stat b { display:block; font-size:28px; font-weight:800; }
+  .stat span { font:500 11px "JetBrains Mono",monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  ol { padding-left:20px; color:var(--muted); } ol b { color:var(--text); }
+  a { color:var(--accent); }
+  footer { margin-top:56px; color:var(--muted); font-size:14px; border-top:1px solid var(--line); padding-top:20px; }
+</style>
+</head>
+<body>
+<main>
+  <div class="label">Bluehost AI Builder Tour · Vibeathon · Dec 3 2026</div>
+  <h1>talk2talk</h1>
+  <p class="lead">Games get the world talking. talk2talk finds where they still can't: Steam games whose players are asking, in their own language, for a translation that doesn't exist yet.</p>
+  <div class="btns">
+    <a class="btn primary" href="https://app-9261f.fef3b.app.bluehost.ai/">Open the live app</a>
+    <a class="btn" href="talk2talk-workflow.html">How it was built</a>
+    <a class="btn" href="https://github.com/wolfwdavid/talk2talk">Source</a>
+  </div>
+
+  <video controls preload="metadata" src="data/talk2talk_demo_v3.mp4" aria-label="59-second demo of talk2talk"></video>
+
+  <div class="stats">
+    <div class="stat"><b>267</b><span>Games scanned</span></div>
+    <div class="stat"><b>1,966</b><span>Language leads</span></div>
+    <div class="stat"><b>1,876</b><span>Translated quotes</span></div>
+    <div class="stat"><b>12</b><span>Languages</span></div>
+  </div>
+
+  <h2>How it works</h2>
+  <ol>
+    <li><b>Collect.</b> Public Steam reviews in 12 languages, the most helpful of the last year.</li>
+    <li><b>Tag.</b> Each candidate review is read and tagged: does it ask for a language, or complain about a translation? Translated to English.</li>
+    <li><b>Score.</b> Leads are plain counts (reviews in the language, asks, complaints), never an AI score.</li>
+    <li><b>Act.</b> Evidence pages, outreach drafts for translators, play-money prediction markets, a language coach and open language packs.</li>
+  </ol>
+
+  <h2>Vision</h2>
+  <p>AI shouldn't start in English and trickle down. talk2talk starts with the words players already write in their own language, so every community can build AI in its own voice.</p>
+
+  <footer>Play credits only, no real money. Steam data is public review text; commercial use needs a legal check.</footer>
+</main>
+</body>
+</html>

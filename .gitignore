@@ -1,0 +1,15 @@
+# Large raw Steam dumps (50-70 MB) and derived review data: rebuild with tools/
+data/raw*.jsonl
+data/tag/
+data/draft/
+data/seed*.json
+data/seed_parts/
+data/candidates.json
+data/phrase_source.json
+data/skipped.txt
+data/talk2talk_demo.mp4
+data/talk2talk_demo_v2.mp4
+*.log
+# Private handoff notes (account links, names)
+tasks/todo.md
+__pycache__/
